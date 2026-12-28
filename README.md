@@ -2,7 +2,7 @@
 
 ARIMA and GARCH models for **321 weekly EUR/USD closing rates (January 2018 – February 2024)**, evaluated on 104 out-of-sample weeks against a random walk and a constant variance. Group study; part of my [quant portfolio](https://github.com/lenguyenquocthang/quant-portfolio).
 
-**Pages:** [Landing](https://lenguyenquocthang.github.io/eurusd-arima-garch/) · [Scroll presentation](https://lenguyenquocthang.github.io/eurusd-arima-garch/presentation/) · [Research report](https://lenguyenquocthang.github.io/eurusd-arima-garch/report/)
+**Pages:** [Landing](https://lenguyenquocthang.github.io/eurusd-arima-garch/) · [Presentation](https://lenguyenquocthang.github.io/eurusd-arima-garch/presentation/) · [Research report](https://lenguyenquocthang.github.io/eurusd-arima-garch/report/)
 
 ## Model
 
@@ -31,7 +31,7 @@ One weekly series; a single volatile episode in the test period; lag 19 was chos
 
 | Path | Content |
 |---|---|
-| `presentation/` | Scroll presentation (VI/EN, light/dark) |
+| `presentation/` | Presentation (Vietnamese/English) |
 | `report/` | Research report (VI/EN) |
 | `data/` | How to obtain the data (files not included) |
 | `code/` | Python code, results (JSON) and figure |
