@@ -1,6 +1,0 @@
-numpy
-pandas
-scipy
-statsmodels>=0.15
-arch>=7
-matplotlib
