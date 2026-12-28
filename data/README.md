@@ -9,4 +9,4 @@ The price data are **not included** in this repository, because they belong to t
 | Columns | `date,eurusd` |
 | Format | `date` is the Sunday that starts the trading week, as YYYY-MM-DD |
 
-A later download can differ slightly from the data used in the study because providers revise and adjust their series. The published results are in `../reestimation/results/`.
+A later download can differ slightly from the data used in the study because providers revise and adjust their series. The published results are in `../code/results/`.

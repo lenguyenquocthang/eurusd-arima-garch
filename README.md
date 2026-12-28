@@ -34,13 +34,13 @@ One weekly series; a single volatile episode in the test period; lag 19 was chos
 | `presentation/` | Scroll presentation (VI/EN, light/dark) |
 | `report/` | Research report (VI/EN) |
 | `data/` | How to obtain the data (files not included) |
-| `reestimation/` | Python code, results (JSON) and figure |
+| `code/` | Python code, results (JSON) and figure |
 | `SUMMARY.md` | One-page summary |
 
 Save the data file in `data/` first (see `data/README.md`), then:
 
 ```bash
-cd reestimation && pip install -r requirements.txt
+cd code && pip install -r requirements.txt
 python run.py
 python make_figures.py
 ```
